@@ -1,0 +1,632 @@
+[
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}",
+  "name": null,
+  "type": "sz",
+  "data": "Logitech WingMan FF Configuration DLL"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}\\InProcServer32",
+  "name": null,
+  "type": "sz",
+  "data": "[SystemFolder]WmJoyF32.dll"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}\\InProcServer32",
+  "name": "ThreadingModel",
+  "type": "sz",
+  "data": "Apartment"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}",
+  "name": null,
+  "type": "sz",
+  "data": "Logitech WingMan FF Configuration DLL"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}\\InProcServer32",
+  "name": null,
+  "type": "sz",
+  "data": "[System64Folder]WmJoyFrc.dll"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{60150902-C4AE-11D1-B59B-00A0C9971EFC}\\InProcServer32",
+  "name": "ThreadingModel",
+  "type": "sz",
+  "data": "Apartment"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}",
+  "name": null,
+  "type": "sz",
+  "data": "Logitech WingMan FF DLL"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}\\InProcServer32",
+  "name": null,
+  "type": "sz",
+  "data": "[SystemFolder]WmJoyF32.dll"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}\\InProcServer32",
+  "name": "ThreadingModel",
+  "type": "sz",
+  "data": "Both"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}",
+  "name": null,
+  "type": "sz",
+  "data": "Logitech WingMan FF DLL"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}\\InProcServer32",
+  "name": null,
+  "type": "sz",
+  "data": "[System64Folder]WmJoyFrc.dll"
+ },
+ {
+  "root": "HKLM",
+  "key": "SOFTWARE\\Classes\\CLSID\\{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}\\InProcServer32",
+  "name": "ThreadingModel",
+  "type": "sz",
+  "data": "Both"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A",
+  "name": "OEMName",
+  "type": "sz",
+  "data": "Logitech Driving Force GT USB"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A",
+  "name": "OEMData",
+  "type": "bin",
+  "data": "4300081015000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\0",
+  "name": null,
+  "type": "sz",
+  "data": "Wheel axis"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\0",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "01810000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\0",
+  "name": "FFAttributes",
+  "type": "bin",
+  "data": "0A00000000010000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\1",
+  "name": null,
+  "type": "sz",
+  "data": "Combined pedals"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\1",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "01810000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\1",
+  "name": "FFAttributes",
+  "type": "bin",
+  "data": "0A00000000010000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\2",
+  "name": null,
+  "type": "sz",
+  "data": "Accelerator"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Axes\\5",
+  "name": null,
+  "type": "sz",
+  "data": "Brake"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\0",
+  "name": null,
+  "type": "sz",
+  "data": "Cross"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\0",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\1",
+  "name": null,
+  "type": "sz",
+  "data": "Square"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\1",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\2",
+  "name": null,
+  "type": "sz",
+  "data": "Circle"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\2",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\3",
+  "name": null,
+  "type": "sz",
+  "data": "Triangle"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\3",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\4",
+  "name": null,
+  "type": "sz",
+  "data": "Right Paddle (R1)"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\4",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\5",
+  "name": null,
+  "type": "sz",
+  "data": "Left Paddle (L1)"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\5",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\6",
+  "name": null,
+  "type": "sz",
+  "data": "R2"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\6",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\7",
+  "name": null,
+  "type": "sz",
+  "data": "L2"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\7",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\8",
+  "name": null,
+  "type": "sz",
+  "data": "Select"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\8",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\9",
+  "name": null,
+  "type": "sz",
+  "data": "Start"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\9",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\10",
+  "name": null,
+  "type": "sz",
+  "data": "R3"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\10",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\11",
+  "name": null,
+  "type": "sz",
+  "data": "L3"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\11",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\12",
+  "name": null,
+  "type": "sz",
+  "data": "Shifter Backwards"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\12",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\13",
+  "name": null,
+  "type": "sz",
+  "data": "Shifter Forwards"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\13",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\14",
+  "name": null,
+  "type": "sz",
+  "data": "Dial Center"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\14",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\15",
+  "name": null,
+  "type": "sz",
+  "data": "Rocker Plus"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\15",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\16",
+  "name": null,
+  "type": "sz",
+  "data": "Dial CW"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\16",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\17",
+  "name": null,
+  "type": "sz",
+  "data": "Dial CCW"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\17",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\18",
+  "name": null,
+  "type": "sz",
+  "data": "Rocker Minus"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\18",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\19",
+  "name": null,
+  "type": "sz",
+  "data": "Horn"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\19",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\20",
+  "name": null,
+  "type": "sz",
+  "data": "PS Button"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\Buttons\\20",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "02800000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "00000000E8030000E8030000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback",
+  "name": "CLSID",
+  "type": "sz",
+  "data": "{8D533A4E-7A5F-11D3-8297-0050DA1A72D3}"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C20-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Constant"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C20-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0000000001860000ED030000ED03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C21-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Ramp Force"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C21-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0100000002860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C22-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Square Wave"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C22-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0200000003860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C23-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Sine Wave"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C23-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0300000003860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C24-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Triangle Wave"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C24-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0400000003860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C25-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Sawtooth Up Wave"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C25-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0500000003860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C26-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Sawtooth Down Wave"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C26-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0600000003860000EF030000EF03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C27-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Spring"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C27-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0700000004D800006D0300006D03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C28-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Damper"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C28-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0800000004D800006D0300006D03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C29-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Inertia"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C29-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0900000004D800006D0300006D03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C2A-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "Friction"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C2A-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0A00000004D800006D0300006D03000030000000"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C2B-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": null,
+  "type": "sz",
+  "data": "CustomForce"
+ },
+ {
+  "root": "HKLM",
+  "key": "SYSTEM\\CurrentControlSet\\Control\\MediaProperties\\PrivateProperties\\Joystick\\OEM\\VID_046D&PID_C29A\\OEMForceFeedback\\Effects\\{13541C2B-8E33-11D0-9AD0-00A0C9A06E35}",
+  "name": "Attributes",
+  "type": "bin",
+  "data": "0001000005860000EF030000EF03000030000000"
+ }
+]

@@ -1,0 +1,12 @@
+# Build output
+/build/
+
+# Logitech's own files: the installers, and the driver backup made by Remove-BlockedDrivers.ps1
+*.msi
+*.exe
+*.dll
+*.cab
+/removed-drivers/
+
+# Written on each PC
+*.log
